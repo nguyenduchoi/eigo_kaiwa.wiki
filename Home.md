@@ -22,3 +22,7 @@
 
 # ページ
 [データベース定義](https://github.com/anhnamxtanh/eigo_kaiwa/wiki/%E3%83%87%E3%83%BC%E3%82%BF%E3%83%99%E3%83%BC%E3%82%B9%E5%AE%9A%E7%BE%A9)
+* 会員登録
+* 会員情報変更
+* パスワードの変更
+* メールアドレスの変更
